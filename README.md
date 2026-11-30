@@ -14,12 +14,12 @@ x install elasticsearch
 
 ## Code insight
 
-Total: **6,795,012** lines of code across **39604** files in the top 5 languages.
+Total: **6,797,792** lines of code across **39623** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 5,922,660 | 932,028 | 864,600 | 34552 |
-| Yaml | 429,101 | 7,736 | 40,524 | 3301 |
+| Java | 5,925,417 | 932,606 | 864,978 | 34569 |
+| Yaml | 429,113 | 7,736 | 40,524 | 3303 |
 | Json | 218,563 | 0 | 35 | 1706 |
 | CHeader | 127,831 | 45,981 | 14,761 | 8 |
 | Cpp | 52,870 | 16,363 | 6,836 | 37 |
@@ -43,34 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v9.4.10` (2026-11-23)
-- **Last commit**: 2026-11-29
+- **Last commit**: 2026-11-30
 
 ## Popularity
 
-- **Stars**: 78,809 · **Forks**: 26,133 · **Open issues**: 49,352 · **Contributors**: 2,289
+- **Stars**: 78,846 · **Forks**: 26,132 · **Open issues**: 49,360 · **Contributors**: 2,289
 
 ## Totals (cumulative)
 
-- **Releases**: 277 · **Merged PRs**: 102615 · **Open PRs**: 1711 · **Closed issues**: 44348 · **Open issues**: 5004 · **Commits**: 109468
+- **Releases**: 277 · **Merged PRs**: 102630 · **Open PRs**: 1715 · **Closed issues**: 44349 · **Open issues**: 5011 · **Commits**: 109476
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 7 | 2217 | 544 | 371 | 435 | 1301 |
-| last60d | 2026-09-30 | 10 | 4597 | 736 | 875 | 656 | 2755 |
-| 90d | 2026-08-31 | 16 | 6185 | 836 | 1315 | 769 | 4001 |
-| last180d | 2026-06-02 | 29 | 10883 | 1038 | 3240 | 1034 | 8287 |
-| 360d | 2025-12-04 | 54 | 17999 | 1210 | 5908 | 1501 | 15207 |
-| last720d | 2024-12-09 | 100 | 32447 | 1399 | 9974 | 2086 | 25582 |
-
-## Distribution status
-
-Reported by **44** distros on [repology.org](https://repology.org/project/elasticsearch). **5** are ✅ on the latest upstream release, **29** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `7.17.27` | ⚠️ outdated |
+| 30d | 2026-10-31 | 7 | 2213 | 546 | 366 | 439 | 1312 |
+| last60d | 2026-10-01 | 10 | 4537 | 730 | 857 | 658 | 2766 |
+| 90d | 2026-09-01 | 16 | 6117 | 835 | 1304 | 770 | 4012 |
+| last180d | 2026-06-03 | 29 | 10829 | 1042 | 3187 | 1034 | 8298 |
+| 360d | 2025-12-05 | 54 | 17965 | 1214 | 5898 | 1506 | 15218 |
+| last720d | 2024-12-10 | 100 | 32395 | 1402 | 9951 | 2087 | 25554 |
 
 ## Improve this data
 
@@ -81,4 +73,4 @@ Install metadata for elasticsearch lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T09:04:38Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T09:34:18Z._
