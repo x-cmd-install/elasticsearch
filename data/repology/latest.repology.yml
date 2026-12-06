@@ -1,3 +1,38 @@
+- repo: nix_stable_26_11
+  srcname: elasticsearch
+  visiblename: elasticsearch
+  version: 7.17.27
+  origversion: null
+  status: outdated
+  summary: Open Source, Distributed, RESTful Search Engine
+  maintainers:
+    - v.dijk.bas@gmail.com
+  licenses:
+    - Elastic-2.0
+  vulnerable: true
+- repo: blackarch
+  srcname: elasticsearch
+  binname: elasticsearch
+  visiblename: elasticsearch
+  version: 7.10.2
+  origversion: 7.10.2-3
+  status: outdated
+  summary: Distributed RESTful search engine built on top of Lucene.
+  licenses:
+    - Apache
+  vulnerable: true
+- repo: nix_stable_26_05
+  srcname: elasticsearch7
+  visiblename: elasticsearch
+  version: 7.17.27
+  origversion: null
+  status: outdated
+  summary: Open Source, Distributed, RESTful Search Engine
+  maintainers:
+    - v.dijk.bas@gmail.com
+  licenses:
+    - Elastic-2.0
+  vulnerable: true
 - repo: aur
   srcname: elasticsearch
   binname: elasticsearch
@@ -23,6 +58,25 @@
     - vvl@aur
   licenses:
     - ELv2
+- repo: chocolatey
+  binname: elasticsearch
+  visiblename: Elasticsearch
+  version: 9.5.7
+  origversion: null
+  status: newest
+  summary: Distributed, scalable, real-time search and analytics engine.
+- repo: exherbo
+  subrepo: CleverCloud
+  srcname: web-apps/elasticsearch-bin
+  visiblename: web-apps/elasticsearch-bin
+  version: 9.5.7
+  origversion: null
+  status: newest
+  summary: Store, search, analyze
+  maintainers:
+    - fallback-mnt-exherbo@repology
+  categories:
+    - web-apps
 - repo: freebsd
   srcname: textproc/elasticsearch94
   binname: elasticsearch94
@@ -47,6 +101,15 @@
     - elastic@freebsd.org
   categories:
     - textproc
+- repo: scoop
+  subrepo: extras
+  binname: elasticsearch
+  visiblename: elasticsearch
+  version: 9.5.7
+  origversion: null
+  status: newest
+  licenses:
+    - Freeware|Apache-2.0
 - repo: wikidata
   srcname: Q3050461
   visiblename: Elasticsearch
@@ -57,61 +120,21 @@
   licenses:
     - Elastic License
     - Server Side Public License
-- repo: scoop
-  subrepo: extras
-  binname: elasticsearch
-  visiblename: elasticsearch
-  version: 9.5.7
-  origversion: null
-  status: newest
-  licenses:
-    - Freeware|Apache-2.0
-- repo: scoop
-  subrepo: versions
-  binname: elasticsearch2
-  visiblename: elasticsearch2
-  version: 2.4.6
-  origversion: null
-  status: legacy
-  licenses:
-    - Freeware|Apache-2.0
-  vulnerable: true
-- repo: slackbuilds
-  srcname: system/elasticsearch
-  visiblename: system/elasticsearch
-  version: 1.4.2
-  origversion: null
-  status: outdated
-  categories:
-    - system
-  vulnerable: true
-- repo: spack
+- repo: raspbian_stable
+  subrepo: main
   srcname: elasticsearch
+  binnames:
+    - libelasticsearch1.7-java
+    - elasticsearch
   visiblename: elasticsearch
-  version: 8.15.2
-  origversion: null
+  version: 1.7.5
+  origversion: 1.7.5-1
   status: outdated
   maintainers:
-    - fallback-mnt-spack@repology
-  vulnerable: true
-- repo: blackarch
-  srcname: elasticsearch
-  binname: elasticsearch
-  visiblename: elasticsearch
-  version: 7.10.2
-  origversion: 7.10.2-3
-  status: outdated
-  summary: Distributed RESTful search engine built on top of Lucene.
-  licenses:
-    - Apache
-  vulnerable: true
-- repo: chocolatey
-  binname: elasticsearch
-  visiblename: Elasticsearch
-  version: 9.5.6
-  origversion: null
-  status: outdated
-  summary: Distributed, scalable, real-time search and analytics engine.
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - bengen@debian.org
+  categories:
+    - misc
   vulnerable: true
 - repo: exherbo
   subrepo: CleverCloud
@@ -130,22 +153,9 @@
   subrepo: CleverCloud
   srcname: web-apps/elasticsearch-bin
   visiblename: web-apps/elasticsearch-bin
-  version: 8.19.25
+  version: 8.19.26
   origversion: null
-  status: outdated
-  summary: Store, search, analyze
-  maintainers:
-    - fallback-mnt-exherbo@repology
-  categories:
-    - web-apps
-  vulnerable: true
-- repo: exherbo
-  subrepo: CleverCloud
-  srcname: web-apps/elasticsearch-bin
-  visiblename: web-apps/elasticsearch-bin
-  version: 9.5.6
-  origversion: null
-  status: outdated
+  status: legacy
   summary: Store, search, analyze
   maintainers:
     - fallback-mnt-exherbo@repology
@@ -165,18 +175,17 @@
   categories:
     - textproc
   vulnerable: true
-- repo: pkgsrc_2026_3
-  srcname: databases/elasticsearch
-  binname: elasticsearch
-  visiblename: databases/elasticsearch
-  version: 6.8.8
-  origversion: 6.8.8nb1
+- repo: nix_stable_26_11
+  srcname: elasticsearch7
+  visiblename: elasticsearch
+  version: 7.17.27
+  origversion: null
   status: outdated
-  summary: Distributed RESTful Search Engine
+  summary: Open Source, Distributed, RESTful Search Engine
   maintainers:
-    - imil@netbsd.org
-  categories:
-    - databases
+    - v.dijk.bas@gmail.com
+  licenses:
+    - Elastic-2.0
   vulnerable: true
 - repo: gentoo
   srcname: app-misc/elasticsearch
@@ -304,15 +313,17 @@
   categories:
     - app-misc
   vulnerable: true
-- repo: scoop
-  subrepo: versions
-  binname: elasticsearch5
-  visiblename: elasticsearch5
-  version: 5.6.16
+- repo: nix_unstable
+  srcname: elasticsearch
+  visiblename: elasticsearch
+  version: 7.17.27
   origversion: null
-  status: legacy
+  status: outdated
+  summary: Open Source, Distributed, RESTful Search Engine
+  maintainers:
+    - v.dijk.bas@gmail.com
   licenses:
-    - Freeware|Apache-2.0
+    - Elastic-2.0
   vulnerable: true
 - repo: liguros_stable
   srcname: app-misc/elasticsearch
@@ -498,30 +509,6 @@
   licenses:
     - Elastic-2.0
   vulnerable: true
-- repo: nix_stable_26_05
-  srcname: elasticsearch7
-  visiblename: elasticsearch
-  version: 7.17.27
-  origversion: null
-  status: outdated
-  summary: Open Source, Distributed, RESTful Search Engine
-  maintainers:
-    - v.dijk.bas@gmail.com
-  licenses:
-    - Elastic-2.0
-  vulnerable: true
-- repo: nix_unstable
-  srcname: elasticsearch
-  visiblename: elasticsearch
-  version: 7.17.27
-  origversion: null
-  status: outdated
-  summary: Open Source, Distributed, RESTful Search Engine
-  maintainers:
-    - v.dijk.bas@gmail.com
-  licenses:
-    - Elastic-2.0
-  vulnerable: true
 - repo: nix_unstable
   srcname: elasticsearch7
   visiblename: elasticsearch
@@ -535,6 +522,19 @@
     - Elastic-2.0
   vulnerable: true
 - repo: pkgsrc_2026_2
+  srcname: databases/elasticsearch
+  binname: elasticsearch
+  visiblename: databases/elasticsearch
+  version: 6.8.8
+  origversion: 6.8.8nb1
+  status: outdated
+  summary: Distributed RESTful Search Engine
+  maintainers:
+    - imil@netbsd.org
+  categories:
+    - databases
+  vulnerable: true
+- repo: pkgsrc_2026_3
   srcname: databases/elasticsearch
   binname: elasticsearch
   visiblename: databases/elasticsearch
@@ -576,22 +576,6 @@
   categories:
     - misc
   vulnerable: true
-- repo: raspbian_stable
-  subrepo: main
-  srcname: elasticsearch
-  binnames:
-    - libelasticsearch1.7-java
-    - elasticsearch
-  visiblename: elasticsearch
-  version: 1.7.5
-  origversion: 1.7.5-1
-  status: outdated
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - bengen@debian.org
-  categories:
-    - misc
-  vulnerable: true
 - repo: raspbian_testing
   subrepo: main
   srcname: elasticsearch
@@ -617,6 +601,44 @@
   status: outdated
   licenses:
     - Freeware|Apache-2.0
+  vulnerable: true
+- repo: scoop
+  subrepo: versions
+  binname: elasticsearch5
+  visiblename: elasticsearch5
+  version: 5.6.16
+  origversion: null
+  status: legacy
+  licenses:
+    - Freeware|Apache-2.0
+  vulnerable: true
+- repo: scoop
+  subrepo: versions
+  binname: elasticsearch2
+  visiblename: elasticsearch2
+  version: 2.4.6
+  origversion: null
+  status: legacy
+  licenses:
+    - Freeware|Apache-2.0
+  vulnerable: true
+- repo: slackbuilds
+  srcname: system/elasticsearch
+  visiblename: system/elasticsearch
+  version: 1.4.2
+  origversion: null
+  status: outdated
+  categories:
+    - system
+  vulnerable: true
+- repo: spack
+  srcname: elasticsearch
+  visiblename: elasticsearch
+  version: 8.15.2
+  origversion: null
+  status: outdated
+  maintainers:
+    - fallback-mnt-spack@repology
   vulnerable: true
 - repo: ubuntu_16_04
   subrepo: xenial/universe
