@@ -14,12 +14,12 @@ x install elasticsearch
 
 ## Code insight
 
-Total: **7,026,698** lines of code across **39793** files in the top 5 languages.
+Total: **7,046,064** lines of code across **39855** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 6,148,084 | 967,526 | 889,548 | 35221 |
-| Yaml | 432,737 | 7,836 | 41,133 | 2782 |
+| Java | 6,166,728 | 969,804 | 891,470 | 35262 |
+| Yaml | 433,290 | 7,839 | 41,176 | 2803 |
 | Json | 219,800 | 0 | 35 | 1741 |
 | CHeader | 127,858 | 45,999 | 14,767 | 9 |
 | Cpp | 53,044 | 16,429 | 6,856 | 40 |
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v9.5.8` (2026-12-15)
-- **Last commit**: 2026-12-15
+- **Last commit**: 2026-12-16
 
 ## Popularity
 
-- **Stars**: 79,527 · **Forks**: 26,146 · **Open issues**: 49,830 · **Contributors**: 2,298
+- **Stars**: 79,533 · **Forks**: 26,147 · **Open issues**: 49,868 · **Contributors**: 2,300
 
 ## Totals (cumulative)
 
-- **Releases**: 279 · **Merged PRs**: 104197 · **Open PRs**: 1860 · **Closed issues**: 44795 · **Open issues**: 5035 · **Commits**: 110519
+- **Releases**: 279 · **Merged PRs**: 104306 · **Open PRs**: 1860 · **Closed issues**: 44808 · **Open issues**: 5060 · **Commits**: 110585
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 5 | 2596 | 586 | 501 | 390 | 1698 |
-| last60d | 2026-10-16 | 9 | 5038 | 808 | 1026 | 630 | 3239 |
-| 90d | 2026-09-16 | 13 | 6866 | 947 | 1532 | 763 | 4530 |
-| last180d | 2026-06-18 | 31 | 11841 | 1173 | 3313 | 1043 | 8890 |
-| 360d | 2025-12-20 | 53 | 19087 | 1350 | 6180 | 1494 | 15925 |
-| last720d | 2024-12-25 | 100 | 33318 | 1542 | 10259 | 2092 | 26151 |
+| 30d | 2026-11-16 | 5 | 2561 | 583 | 495 | 407 | 1776 |
+| last60d | 2026-10-17 | 9 | 5138 | 806 | 1038 | 654 | 3317 |
+| 90d | 2026-09-17 | 13 | 6888 | 945 | 1532 | 787 | 4608 |
+| last180d | 2026-06-19 | 31 | 11891 | 1173 | 3303 | 1064 | 8968 |
+| 360d | 2025-12-21 | 53 | 19194 | 1351 | 6192 | 1519 | 16003 |
+| last720d | 2024-12-26 | 100 | 33410 | 1543 | 10270 | 2117 | 26216 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for elasticsearch lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T21:35:37Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T15:41:35Z._
