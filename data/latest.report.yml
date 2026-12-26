@@ -2,28 +2,28 @@ about:
   description: "Free and Open Source, Distributed, RESTful Search Engine"
   license: NOASSERTION
   homepage: https://www.elastic.co/products/elasticsearch
-  head: 8c84a83
+  head: fe03a02
   archived: false
   latestVersion: "v9.5.9"
   latestRelease: "v9.5.9"
   latestPrerelease: ""
-  collectedAt: 2026-12-25T06:48:31Z
+  collectedAt: 2026-12-26T06:30:50Z
 timeline:
   created: 2010-02-08
-  lastCommit: 2026-12-25
+  lastCommit: 2026-12-26
   lastVersion: 2026-12-22
   lastRelease: 2026-12-22
   lastPrerelease: 
 popularity:
-  star: 79592
+  star: 79608
   watcher: 2662
-  fork: 26102
+  fork: 26098
   release: 281
   contributor: 2307
-  pullRequest: 120980
-  issue: 50014
+  pullRequest: 120995
+  issue: 50020
 language:
-  Java: 351780031
+  Java: 351926889
   C++: 10948754
   Groovy: 1058383
   TypeScript: 533267
@@ -43,79 +43,79 @@ language:
   JavaScript: 1268
   Mustache: 58
   FreeMarker: 45
-totalBytes: 365343530
+totalBytes: 365490388
 recent:
   last30d:
-    since: 2026-11-25
+    since: 2026-11-26
     release: 4
-    mergedPR: 2436
-    openPR: 590
-    closedIssue: 451
-    openIssue: 316
-    commit: 1881
+    mergedPR: 2313
+    openPR: 591
+    closedIssue: 398
+    openIssue: 312
+    commit: 1886
   last60d:
-    since: 2026-10-26
+    since: 2026-10-27
     release: 11
-    mergedPR: 5156
-    openPR: 827
-    closedIssue: 1013
-    openIssue: 586
-    commit: 3555
+    mergedPR: 5036
+    openPR: 830
+    closedIssue: 988
+    openIssue: 583
+    commit: 3560
   last90d:
-    since: 2026-09-26
+    since: 2026-09-27
     release: 14
-    mergedPR: 7229
-    openPR: 983
-    closedIssue: 1506
-    openIssue: 739
-    commit: 4874
+    mergedPR: 7235
+    openPR: 990
+    closedIssue: 1500
+    openIssue: 744
+    commit: 4879
   last180d:
-    since: 2026-06-28
+    since: 2026-06-29
     release: 31
-    mergedPR: 12287
-    openPR: 1214
-    closedIssue: 3329
-    openIssue: 1023
-    commit: 9104
+    mergedPR: 12247
+    openPR: 1220
+    closedIssue: 3321
+    openIssue: 1027
+    commit: 9109
   last360d:
-    since: 2025-12-30
+    since: 2025-12-31
     release: 55
     mergedPR: 19790
-    openPR: 1408
-    closedIssue: 6340
-    openIssue: 1480
-    commit: 16420
+    openPR: 1414
+    closedIssue: 6339
+    openIssue: 1486
+    commit: 16425
   last720d:
-    since: 2025-01-04
+    since: 2025-01-05
     release: 100
-    mergedPR: 33982
-    openPR: 1601
+    mergedPR: 33983
+    openPR: 1608
     closedIssue: 10392
-    openIssue: 2078
-    commit: 26624
+    openIssue: 2084
+    commit: 26619
 total:
   release: 281
-  mergedPR: 105061
-  openPR: 1918
+  mergedPR: 105069
+  openPR: 1925
   closedIssue: 44993
-  openIssue: 5021
-  commit: 111109
+  openIssue: 5027
+  commit: 111114
 ---
 path: /home/runner/.x-repo/github.com/elastic/elasticsearch
-collectedAt: 2026-12-25T06:51:38Z
+collectedAt: 2026-12-26T06:33:42Z
 loc:
   Java:
-    code: 6351729
-    comments: 990337
-    blanks: 909195
-    files: 35633
+    code: 6355385
+    comments: 990572
+    blanks: 909432
+    files: 35636
   Yaml:
-    code: 437787
+    code: 437813
     comments: 7906
     blanks: 41321
-    files: 2953
+    files: 2958
   Json:
-    code: 224943
+    code: 224951
     comments: 0
     blanks: 35
     files: 1749
@@ -250,10 +250,10 @@ loc:
     blanks: 21598
     files: 1025
 total:
-  code: 7247082
-  comments: 1343825
-  blanks: 1061268
-  files: 45834
+  code: 7250772
+  comments: 1344060
+  blanks: 1061505
+  files: 45842
 ---
 date: "2026-11-30"
 repo:
